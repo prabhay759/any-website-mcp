@@ -4,10 +4,8 @@ services:
     ports:
       - "3000:3000"
     environment:
+      WEBSITE_URL: "${WEBSITE_URL}"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY}"
       PORT: "3000"
-      SESSION_TIMEOUT_MINUTES: "30"
-      MAX_SESSIONS: "10"
-      DEFAULT_VIEWPORT_WIDTH: "1280"
-      DEFAULT_VIEWPORT_HEIGHT: "720"
     shm_size: '2gb'
     restart: unless-stopped
